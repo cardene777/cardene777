@@ -32,3 +32,13 @@
 ```
 
     
+
+---
+
+![](./3-stats.svg)
+
+```
+![](https://raw.githubusercontent.com/cardene777/cardene777/main/profile-summary-card-output/holi/3-stats.svg)
+```
+
+    
